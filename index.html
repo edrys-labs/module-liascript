@@ -10,6 +10,10 @@
       name="description"
       content="Interactive LiaScript courses (quizzes, surveys, code, animations) from a course URL or Markdown, optionally synced within a room. For more information see <br><a href='https://github.com/edrys-labs/module-liascript' target='_blank'>https://github.com/edrys-labs/module-liascript</a>"
     />
+    <meta name="description" lang="de" content="Interaktive LiaScript-Kurse (Quizze, Umfragen, Code, Animationen) aus einer Kurs-URL oder aus Markdown, optional innerhalb eines Raums synchronisiert. Mehr Informationen: <br><a href='https://github.com/edrys-labs/module-liascript' target='_blank'>https://github.com/edrys-labs/module-liascript</a>" />
+    <meta name="description" lang="uk" content="Інтерактивні курси LiaScript (тести, опитування, код, анімації) з URL курсу або з Markdown, за бажанням синхронізовані в межах кімнати. Докладніше: <br><a href='https://github.com/edrys-labs/module-liascript' target='_blank'>https://github.com/edrys-labs/module-liascript</a>" />
+    <meta name="description" lang="ar" content="دورات LiaScript تفاعلية (اختبارات واستطلاعات وكود ورسوم متحركة) من رابط دورة أو من Markdown، مع مزامنة اختيارية داخل الغرفة. لمزيد من المعلومات: <br><a href='https://github.com/edrys-labs/module-liascript' target='_blank'>https://github.com/edrys-labs/module-liascript</a>" />
+    <meta name="description" lang="es" content="Cursos interactivos de LiaScript (cuestionarios, encuestas, código, animaciones) desde una URL de curso o desde Markdown, opcionalmente sincronizados dentro de una sala. Más información: <br><a href='https://github.com/edrys-labs/module-liascript' target='_blank'>https://github.com/edrys-labs/module-liascript</a>" />
     <meta name="show-in" content="*" />
     <meta
       name="module-config"
@@ -17,19 +21,47 @@
         'config': {
           'course': {
             'type': 'text',
-            'hint': 'URL of a LiaScript course, i.e. its raw Markdown (e.g. https://raw.githubusercontent.com/.../README.md); used instead of content',
+            'label': { 'en': 'Course URL', 'de': 'Kurs-URL', 'uk': 'URL курсу', 'ar': 'رابط الدورة', 'es': 'URL del curso' },
+            'hint': {
+              'en': 'URL of a LiaScript course, i.e. its raw Markdown (e.g. https://raw.githubusercontent.com/.../README.md); used instead of content',
+              'de': 'URL eines LiaScript-Kurses, also seines rohen Markdowns (z. B. https://raw.githubusercontent.com/.../README.md); wird statt des Inhalts verwendet',
+              'uk': 'URL курсу LiaScript, тобто його сирого Markdown (напр. https://raw.githubusercontent.com/.../README.md); використовується замість вмісту',
+              'ar': 'رابط دورة LiaScript، أي ملف Markdown الخام لها (مثل https://raw.githubusercontent.com/.../README.md)؛ يُستخدم بدلًا من المحتوى',
+              'es': 'URL de un curso de LiaScript, es decir, su Markdown sin procesar (p. ej. https://raw.githubusercontent.com/.../README.md); se usa en lugar del contenido'
+            }
           },
           'content': {
             'type': 'code-area',
-            'hint': 'LiaScript Markdown of the course, used when course is empty',
+            'label': { 'en': 'Content', 'de': 'Inhalt', 'uk': 'Вміст', 'ar': 'المحتوى', 'es': 'Contenido' },
+            'hint': {
+              'en': 'LiaScript Markdown of the course, used when course is empty',
+              'de': 'LiaScript-Markdown des Kurses, wird verwendet, wenn die Kurs-URL leer ist',
+              'uk': 'LiaScript Markdown курсу, використовується, коли URL курсу порожній',
+              'ar': 'نص LiaScript Markdown للدورة، يُستخدم عندما يكون رابط الدورة فارغًا',
+              'es': 'Markdown de LiaScript del curso, se usa cuando la URL del curso está vacía'
+            }
           },
           'classroom': {
             'type': 'boolean',
-            'hint': 'Classroom mode: share quiz and survey results and a chat between the users of a room (the Lobby too); each user joins with connect in the LiaScript classroom dialog',
+            'label': { 'en': 'Classroom mode', 'de': 'Klassenzimmer-Modus', 'uk': 'Режим класу', 'ar': 'وضع الفصل', 'es': 'Modo aula' },
+            'hint': {
+              'en': 'Classroom mode: share quiz and survey results and a chat between the users of a room (the Lobby too); each user joins with connect in the LiaScript classroom dialog',
+              'de': 'Klassenzimmer-Modus: Quiz- und Umfrageergebnisse sowie ein Chat werden zwischen den Personen eines Raums geteilt (auch in der Lobby); alle treten über „connect“ im Klassenzimmer-Dialog von LiaScript bei',
+              'uk': 'Режим класу: результати тестів і опитувань та чат спільні для користувачів кімнати (і в Лобі); кожен приєднується через connect у діалозі класу LiaScript',
+              'ar': 'وضع الفصل: مشاركة نتائج الاختبارات والاستطلاعات ودردشة بين مستخدمي الغرفة (والردهة أيضًا)؛ ينضم كل مستخدم عبر connect في نافذة الفصل في LiaScript',
+              'es': 'Modo aula: comparte resultados de cuestionarios y encuestas y un chat entre los usuarios de una sala (también el Lobby); cada usuario se une con connect en el diálogo del aula de LiaScript'
+            }
           },
           'player': {
             'type': 'text',
-            'hint': 'LiaScript player to use, e.g. a pinned or self-hosted build (default https://liascript.github.io/course/)',
+            'label': { 'en': 'Player', 'de': 'Player', 'uk': 'Програвач', 'ar': 'المشغّل', 'es': 'Reproductor' },
+            'hint': {
+              'en': 'LiaScript player to use, e.g. a pinned or self-hosted build (default https://liascript.github.io/course/)',
+              'de': 'Zu verwendender LiaScript-Player, z. B. eine feste oder selbst gehostete Version (Standard https://liascript.github.io/course/)',
+              'uk': 'Програвач LiaScript, напр. зафіксована або власна збірка (типово https://liascript.github.io/course/)',
+              'ar': 'مشغّل LiaScript المستخدم، مثل إصدار مثبّت أو مستضاف ذاتيًا (الافتراضي https://liascript.github.io/course/)',
+              'es': 'Reproductor de LiaScript que se usa, p. ej. una versión fija o alojada por ti (por defecto https://liascript.github.io/course/)'
+            }
           }
         }
       }"
@@ -96,6 +128,58 @@
 
     <script>
       const DEFAULT_PLAYER = 'https://liascript.github.io/course/'
+
+      // The module's own texts in the classroom's languages; Edrys.language picks one,
+      // English when it or a text is missing. The course follows LiaScript's own language.
+      const TEXTS = {
+        en: {
+          loading: 'Loading LiaScript…',
+          course: 'LiaScript course',
+          empty: 'No course yet: set course (the URL of a LiaScript course) or content (LiaScript Markdown) in the module settings.',
+          badPlayer: 'The player setting is not a URL: {player}. Fix or clear it in the module settings.',
+        },
+        de: {
+          loading: 'LiaScript wird geladen…',
+          course: 'LiaScript-Kurs',
+          empty: 'Noch kein Kurs: Trage in den Moduleinstellungen eine Kurs-URL (course) oder einen Inhalt (content, LiaScript-Markdown) ein.',
+          badPlayer: 'Die Player-Einstellung ist keine URL: {player}. Korrigiere oder leere sie in den Moduleinstellungen.',
+        },
+        uk: {
+          loading: 'Завантаження LiaScript…',
+          course: 'Курс LiaScript',
+          empty: 'Курсу ще немає: вкажіть у налаштуваннях модуля URL курсу (course) або вміст (content, LiaScript Markdown).',
+          badPlayer: 'Налаштування програвача не є URL: {player}. Виправте або очистьте його в налаштуваннях модуля.',
+        },
+        ar: {
+          loading: 'جارٍ تحميل LiaScript…',
+          course: 'دورة LiaScript',
+          empty: 'لا توجد دورة بعد: حدّد رابط الدورة (course) أو المحتوى (content، أي LiaScript Markdown) في إعدادات الوحدة.',
+          badPlayer: 'إعداد المشغّل ليس رابطًا: {player}. صحّحه أو امسحه في إعدادات الوحدة.',
+        },
+        es: {
+          loading: 'Cargando LiaScript…',
+          course: 'Curso de LiaScript',
+          empty: 'Aún no hay curso: indica una URL del curso (course) o un contenido (content, Markdown de LiaScript) en la configuración del módulo.',
+          badPlayer: 'El ajuste del reproductor no es una URL: {player}. Corrígelo o bórralo en la configuración del módulo.',
+        },
+      }
+
+      function t(key, vars = {}) {
+        const texts = TEXTS[(Edrys.language || 'en').split('-')[0]] || TEXTS.en
+        return (texts[key] || TEXTS.en[key]).replace(/\{(\w+)\}/g, (_, name) => vars[name])
+      }
+
+      for (const lang in TEXTS) {
+        console.assert(Object.keys(TEXTS[lang]).join() === Object.keys(TEXTS.en).join(), `LiaScript: texts of ${lang}`)
+      }
+
+      // the message shown, kept so a language change can draw it again
+      let shown = { key: 'loading' }
+
+      function translatePage() {
+        document.getElementById('message').textContent = t(shown.key, shown.vars)
+        document.getElementById('player').title = t('course')
+      }
 
       // the player's server rejects longer request URLs (GitHub Pages: 414 above ~8 KB)
       const MAX_QUERY = 7000
@@ -199,20 +283,21 @@
         })
       }
 
-      function showMessage(text) {
-        const message = document.getElementById('message')
-        message.classList.remove('loading')
-        message.textContent = text
+      function showMessage(key, vars) {
+        shown = { key, vars }
+        document.getElementById('message').classList.remove('loading')
+        translatePage()
       }
+
+      translatePage()
+      Edrys.onLanguage?.(translatePage)
 
       Edrys.onReady(async () => {
         const config = asObject(Edrys.module.config)
         const player = document.getElementById('player')
 
         if (!config.course && !config.content) {
-          showMessage(
-            'No course yet: set course (the URL of a LiaScript course) or content (LiaScript Markdown) in the module settings.'
-          )
+          showMessage('empty')
           return
         }
 
@@ -220,7 +305,7 @@
         try {
           origin = new URL(config.player || DEFAULT_PLAYER).origin
         } catch (e) {
-          showMessage(`The player setting is not a URL: ${config.player}. Fix or clear it in the module settings.`)
+          showMessage('badPlayer', { player: config.player })
           return
         }
 
